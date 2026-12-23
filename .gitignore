@@ -1,0 +1,23 @@
+# Berkas sistem dan editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Berkas sementara
+*.tmp
+*.log
+tmp/
+temp/
+
+# Rahasia dan akun jangan pernah masuk repo
+.env
+.env.*
+*.key
+*.pem
+*cookie*
+*token*
+*password*
+credentials*.json
