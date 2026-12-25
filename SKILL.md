@@ -71,3 +71,13 @@ Minta persetujuan pemilik dulu sebelum melakukan hal berikut.
 Bahasa Indonesia yang jelas dan ringkas dan profesional.
 Jelaskan istilah teknis dengan contoh sederhana.
 Bedakan fakta dan dugaan di setiap bagian laporan.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Baca `panduan/pendukung-animasi-visual-3d.md` bila tugas butuh gerakan halus atau partikel atau lapisan kedalaman pseudo 3D atau simulasi atau visual data.
+Fokus repo ini adalah visualisasi tren dan perbandingan topik.
+Urutan pilihan awalnya adalah D3 jauh di depan lalu anime.js.
+Kelima library pendukungnya adalah anime.js dan react-spring dan PixiJS dan p5.js dan D3.
+Library itu bukan mesin model 3D sejati dan agent wajib jujur soal batas pseudo 3D.
+Jangan menjalankan atau menyalin kode repo asing dan cek lisensi sebelum memakai library.
+Grafik wajib menyebut sumber tanggal dan rentang data. Jangan mengarang angka tren atau memotong sumbu grafik agar terlihat dramatis.
